@@ -27,6 +27,7 @@ npm install
 # Install frontend dependencies
 cd ../frontend
 npm install
+
 ▶️ Running the Project
 cd backend
 npm start
